@@ -1,0 +1,101 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  /* Aetna brand purple palette */
+  --color-cvs-purple-50: #f5f0ff;
+  --color-cvs-purple-100: #ede5ff;
+  --color-cvs-purple-200: #d4c4ff;
+  --color-cvs-purple-300: #b69dff;
+  --color-cvs-purple-400: #9370ff;
+  --color-cvs-purple-500: #7d3eff;
+  --color-cvs-purple-600: #6b21d6;
+  --color-cvs-purple-700: #56179f;
+  --color-cvs-purple-800: #461382;
+  --color-cvs-purple-900: #2d0d55;
+
+  /* Aetna accent warm */
+  --color-warm-50:  #fff8f1;
+  --color-warm-100: #fff0db;
+  --color-warm-200: #ffd9a8;
+  --color-warm-300: #ffc06e;
+  --color-warm-400: #ffa338;
+  --color-warm-500: #f08000;
+
+  /* Semantic surfaces */
+  --color-surface-primary: #ffffff;
+  --color-surface-secondary: #f8f9fc;
+  --color-surface-tertiary: #f1f3f8;
+  --color-surface-hover: #eef0f6;
+  --color-surface-active: #e4e7f0;
+
+  /* Semantic borders */
+  --color-line-subtle: #e8ecf2;
+  --color-line-default: #d0d6e1;
+  --color-line-strong: #b0b8c9;
+
+  /* Semantic text */
+  --color-ink-primary: #1a1e2e;
+  --color-ink-secondary: #4a5068;
+  --color-ink-tertiary: #6e7590;
+  --color-ink-placeholder: #9ca3b8;
+
+  /* Risk / status */
+  --color-status-success: #0d8a4a;
+  --color-status-success-bg: #e8faf0;
+  --color-status-warning: #c27800;
+  --color-status-warning-bg: #fff6e5;
+  --color-status-danger: #c9233a;
+  --color-status-danger-bg: #fde8eb;
+  --color-status-info: #1a6dcc;
+  --color-status-info-bg: #e6f1ff;
+
+  /* Segment tokens (A–F performance tiers) */
+  --color-seg-A: #6b21d6;
+  --color-seg-B: #1a6dcc;
+  --color-seg-C: #0c7faa;
+  --color-seg-D: #c27800;
+  --color-seg-F: #c9233a;
+
+  /* Font family */
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.07), 0 1px 3px rgba(0,0,0,0.04);
+  --shadow-lg: 0 10px 32px rgba(0,0,0,0.08), 0 2px 8px rgba(0,0,0,0.04);
+  --shadow-focus: 0 0 0 3px rgba(107,33,214,0.24);
+}
+
+html { font-size: 15px; }
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--color-surface-secondary);
+  color: var(--color-ink-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-line-default); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-line-strong); }
+
+/* Focus ring utility */
+.focus-ring:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-focus);
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
